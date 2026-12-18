@@ -1,4 +1,4 @@
-# BiTE — Bitcoin High School
+# BiTE — Bitcoin High School [ACTIVE]
 
 **Bitcoin High School** ([bitcoinhighschool.com](https://bitcoinhighschool.com)) is an online STEM education platform that incentivises learning with real Bitcoin rewards. Students sign up, attempt timed quizzes across categories like Game Theory, Computer Science, Cryptography, AI, and Robotics, and earn Satoshi (sats) based on their scores. Rewards are paid out instantly via the Bitcoin Lightning Network to a linked [Blink](https://www.blink.sv/) wallet.
 
